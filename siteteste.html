@@ -1,0 +1,172 @@
+c:\User<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jamerson Sports PE</title>
+  <link rel="shortcut icon" href="teste.ico" type="image/x-icon" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: 
+        linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.95)),
+        url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Bandeira_de_Pernambuco.svg/1024px-Bandeira_de_Pernambuco.svg.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #1a1a1a;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+    header h2 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: #555;
+      margin: 0;
+      font-style: italic;
+    }
+
+    main {
+      width: 100%;
+      max-width: 960px;
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px 30px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .time-card {
+      background: #fefefe;
+      border-radius: 14px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    .time-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 14px 32px rgba(0,0,0,0.2);
+    }
+
+    .time-card img {
+      width: 110px;
+      height: 110px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 3px solid #74ebd5;
+      background: #fff;
+      padding: 8px;
+      filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.05));
+    }
+
+    .time-card a {
+      text-decoration: none;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      color: #1a1a1a;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 14px 24px;
+      border-radius: 35px;
+      box-shadow: 0 6px 12px rgba(116,235,213,0.6);
+      transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+      user-select: none;
+      display: inline-block;
+      width: 100%;
+      max-width: 250px;
+    }
+
+    .time-card a:hover,
+    .time-card a:focus-visible {
+      background: linear-gradient(135deg, #ACB6E5, #74ebd5);
+      box-shadow: 0 8px 18px rgba(172,182,229,0.8);
+      color: #004466;
+      outline: none;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: #444;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      main {
+        padding: 30px 15px;
+        grid-template-columns: 1fr;
+      }
+      .time-card a {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jamerson Sports PE</h1>
+    <h2>Principais notícias dos times de Pernambuco</h2>
+  </header>
+
+  <main>
+    <article class="time-card">
+      <img src="santa cruz.png" alt="Escudo do Santa Cruz" />
+      <a href="https://ge.globo.com/pe/futebol/times/santa-cruz/" target="_blank" rel="noopener noreferrer" aria-label="Acesse notícias do Santa Cruz">
+        Acesse notícias do Santa Cruz
+      </a>
+    </article>
+
+    <article class="time-card">
+      <img src="sport-recife-logo.png" alt="Escudo do Sport Recife" />
+      <a href="https://ge.globo.com/pe/futebol/times/sport/" target="_blank" rel="noopener noreferrer" aria-label="Acesse notícias do Sport">
+        Acesse notícias do Sport
+      </a>
+    </article>
+
+    <article class="time-card">
+      <img src="nautico-logo-1-2048x2048.png" alt="Escudo do Náutico" />
+      <a href="https://ge.globo.com/pe/futebol/times/nautico/" target="_blank" rel="noopener noreferrer" aria-label="Acesse notícias do Náutico">
+        Acesse notícias do Náutico
+      </a>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 A&J Esportes PE. Todos os direitos reservados.</p>
+    <p>Desenvolvido por Jamerson</p>
+  </footer>
+
+</body>
+</html>
